@@ -1,0 +1,10 @@
+^D:\_STOREROOM\PROJECTS\CPP-BASED-NEURAL-NETWORK\BUILD\CMAKEFILES\DC92C9AB6847E315BC4191091CD15DDC\GENERATE.STAMP.RULE
+setlocal
+D:\Development\CMake\bin\cmake.exe -SD:/_Storeroom/Projects/cpp-based-neural-network -BD:/_Storeroom/Projects/cpp-based-neural-network/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/_Storeroom/Projects/cpp-based-neural-network/build/NeuralNetwork.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

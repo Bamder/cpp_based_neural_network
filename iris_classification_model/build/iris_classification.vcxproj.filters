@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\iris_classification_model\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\iris_classification_model\src\data_loader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\common\activation\activation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\common\network\network_base.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\fnn\network.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\fnn\layer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\fnn\neuron.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\common\loss_function\mse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\common\loss_function\cross_entropy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\common\optimizer\sgd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\fnn\optimizer\momentum.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\_Storeroom\Projects\cpp-based-neural-network\mini_neucpp\src\fnn\optimizer\adam.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\_Storeroom\Projects\cpp-based-neural-network\iris_classification_model\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{83A2211D-7AED-3F21-BB98-439DBB930BE9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

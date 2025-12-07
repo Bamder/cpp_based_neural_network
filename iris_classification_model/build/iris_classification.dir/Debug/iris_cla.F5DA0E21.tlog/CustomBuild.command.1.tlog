@@ -1,0 +1,10 @@
+^D:\_STOREROOM\PROJECTS\CPP-BASED-NEURAL-NETWORK\IRIS_CLASSIFICATION_MODEL\CMAKELISTS.TXT
+setlocal
+D:\Development\CMake\bin\cmake.exe -SD:/_Storeroom/Projects/cpp-based-neural-network/iris_classification_model -BD:/_Storeroom/Projects/cpp-based-neural-network/iris_classification_model/build --check-stamp-file D:/_Storeroom/Projects/cpp-based-neural-network/iris_classification_model/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

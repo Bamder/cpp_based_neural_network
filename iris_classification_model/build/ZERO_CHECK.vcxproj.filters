@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\_Storeroom\Projects\cpp-based-neural-network\iris_classification_model\build\CMakeFiles\208c6dc655452ceca0fff62b11bd1f2c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9B48C29D-3459-3EB4-8B06-CC887EBE8A59}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
